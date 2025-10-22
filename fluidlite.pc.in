@@ -10,4 +10,5 @@ Version: @fluidlite_VERSION@
 Libs: -L${libdir} -lfluidlite
 Libs.private: @PC_LIBS@
 Cflags: -I${includedir}
+Cflags.private: -DFLUIDLITE_STATIC
 Requires.private: @PC_REQUIRES@
